@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Systems Overview: ERP, MES, SCADA, PLC & Validation | TechniMonk</title>
+<meta name="description" content="A plain-language guide to the ISA-95 stack: ERP, MES, SCADA, PLC/DCS and equipment, and how validation wraps around them.">
+<link rel="canonical" href="https://www.technimonk.ie/systems-overview.html">
+<meta name="theme-color" content="#1d3048">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TechniMonk Limited">
+<meta property="og:title" content="Systems Overview: ERP, MES, SCADA, PLC & Validation | TechniMonk">
+<meta property="og:description" content="A plain-language guide to the ISA-95 stack: ERP, MES, SCADA, PLC/DCS and equipment, and how validation wraps around them.">
+<meta property="og:url" content="https://www.technimonk.ie/systems-overview.html">
+<meta property="og:image" content="https://www.technimonk.ie/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="artifact-thumbnail" href="assets/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "TechniMonk Limited", "slogan": "Discipline built into every system", "url": "https://www.technimonk.ie/", "logo": "https://www.technimonk.ie/assets/logo.png", "email": "sales@technimonk.ie", "telephone": "+353896035006", "description": "MES, industrial automation, validation and technical resourcing for pharma, biotech and regulated manufacturers.", "areaServed": ["IE", "GB", "EU", "IN"], "knowsAbout": ["Manufacturing Execution Systems", "Vendor-neutral MES implementation", "Electronic batch records", "PLC", "SCADA", "DCS", "GAMP 5", "Computer System Validation", "21 CFR Part 11", "EU GMP Annex 11", "ISA-95", "ISA-88"], "location": [{"@type": "Place", "name": "TechniMonk Ireland", "address": {"@type": "PostalAddress", "addressLocality": "Kildare", "addressRegion": "County Kildare", "addressCountry": "IE"}}, {"@type": "Place", "name": "TechniMonk India", "address": {"@type": "PostalAddress", "addressLocality": "Mumbai", "addressRegion": "Maharashtra", "addressCountry": "IN"}}], "founder": {"@type": "Person", "name": "Jatin Mer", "jobTitle": "Company Director & Lead MES/Industrial Automation Consultant"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+ <div class="wrap nav">
+  <a class="brand" href="index.html" aria-label="TechniMonk home">
+   <img src="assets/logo.png" alt="TechniMonk" width="207" height="34">
+   <small>Discipline built into every system</small>
+  </a>
+  <button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Menu">
+   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+  </button>
+  <nav aria-label="Main"><ul class="menu" id="menu"><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="expertise.html">Expertise</a></li><li><a href="digital-transformation.html">Digital transformation</a></li><li><a href="readiness-check.html">Readiness check</a></li><li><a href="estimator.html">MES estimator</a></li><li class="cta"><a class="btn primary small" href="contact.html">Get in touch</a></li></ul></nav>
+ </div>
+</header>
+<main id="main">
+<section class="page-hero">
+ <div class="wrap">
+  <div class="crumbs"><a href="index.html">Home</a> / Systems overview</div>
+  <div class="label">Systems overview</div>
+  <h1>How plant systems fit together, in plain language</h1>
+  <p class="lede">New to MES, automation or validation? Select a layer of the stack to see what it is, what it does and who works with it. Then test yourself with three quick questions.</p>
+  
+ </div>
+</section>
+
+<section class="band"><div class="wrap split" style="align-items:start">
+ <div><div class="layers" role="tablist" aria-orientation="vertical" aria-label="System layers"><button class="layer" role="tab" id="tab-erp" aria-controls="layer-panel" aria-selected="false" data-id="erp"><span class="lv">L4</span><span><b>ERP</b><small>Business planning</small></span><span aria-hidden="true">&rarr;</span></button><button class="layer" role="tab" id="tab-mes" aria-controls="layer-panel" aria-selected="true" data-id="mes"><span class="lv">L3</span><span><b>MES</b><small>Runs and records production</small></span><span aria-hidden="true">&rarr;</span></button><button class="layer" role="tab" id="tab-scada" aria-controls="layer-panel" aria-selected="false" data-id="scada"><span class="lv">L2</span><span><b>SCADA / HMI</b><small>Supervises the plant</small></span><span aria-hidden="true">&rarr;</span></button><button class="layer" role="tab" id="tab-plc" aria-controls="layer-panel" aria-selected="false" data-id="plc"><span class="lv">L1</span><span><b>PLC / DCS</b><small>Controls machines and processes</small></span><span aria-hidden="true">&rarr;</span></button><button class="layer" role="tab" id="tab-equip" aria-controls="layer-panel" aria-selected="false" data-id="equip"><span class="lv">L0</span><span><b>Equipment</b><small>The machines that make the product</small></span><span aria-hidden="true">&rarr;</span></button><button class="layer val" role="tab" id="tab-val" aria-controls="layer-panel" aria-selected="false" data-id="val"><span class="lv">All</span><span><b>Validation & compliance</b><small>Wraps around every layer</small></span><span aria-hidden="true">&rarr;</span></button></div>
+ <p class="small muted" style="margin-top:14px">Orders and instructions flow down the stack. Data and results flow up. Validation surrounds all of it.</p></div>
+ <div class="panel" id="layer-panel" role="tabpanel" aria-live="polite"></div>
+</div></section>
+<section class="band alt"><div class="wrap">
+ <div class="head"><div><div class="label">Quick glossary</div><h2>Terms you will hear on an MES project</h2></div></div>
+ <div class="grid g2"><div class="card"><h3 style="font-size:17px">EBR / MBR</h3><p>Electronic batch record / master batch record. The MBR is the recipe template; the EBR is the executed record of one batch.</p></div><div class="card"><h3 style="font-size:17px">Review by exception</h3><p>QA reviews only the deviations an MES flags, rather than every entry in the batch record.</p></div><div class="card"><h3 style="font-size:17px">GAMP 5</h3><p>ISPE's risk-based guide to validating computerised systems used in GxP manufacturing.</p></div><div class="card"><h3 style="font-size:17px">CSV / CSA</h3><p>Computer system validation, and computer software assurance, a risk-based approach that focuses testing effort where it matters.</p></div><div class="card"><h3 style="font-size:17px">21 CFR Part 11</h3><p>US FDA rule on electronic records and electronic signatures.</p></div><div class="card"><h3 style="font-size:17px">Annex 11</h3><p>EU GMP guidance for computerised systems.</p></div><div class="card"><h3 style="font-size:17px">ALCOA+</h3><p>Data integrity principles: attributable, legible, contemporaneous, original and accurate, plus complete, consistent, enduring and available.</p></div><div class="card"><h3 style="font-size:17px">ISA-95 / ISA-88</h3><p>Standards for linking business and control systems, and for structuring batch control.</p></div><div class="card"><h3 style="font-size:17px">OEE</h3><p>Overall Equipment Effectiveness. A score combining availability, performance and quality.</p></div><div class="card"><h3 style="font-size:17px">Audit trail</h3><p>A secure, time-stamped record of who did what, and when.</p></div></div>
+</div></section>
+<section class="band"><div class="wrap split">
+ <div class="reveal"><div class="label">Test yourself</div><h2>Three quick questions</h2><p class="muted">Pick an answer to see the explanation.</p></div>
+ <form onsubmit="return false"><fieldset class="q" style="border:1px solid var(--line)" data-a="1"><legend class="meta">Question 1 of 3</legend><h3>Which system produces the electronic batch record?</h3><div class="opts"><label class="opt"><input type="radio" name="sq0" value="0">ERP</label><label class="opt"><input type="radio" name="sq0" value="1">MES</label><label class="opt"><input type="radio" name="sq0" value="2">PLC</label></div><p class="small fb" style="margin:12px 0 0" aria-live="polite" data-e="The MES guides execution step by step and captures the data and signatures that make up the EBR."></p></fieldset><fieldset class="q" style="border:1px solid var(--line)" data-a="1"><legend class="meta">Question 2 of 3</legend><h3>Where does interlock and control logic usually run?</h3><div class="opts"><label class="opt"><input type="radio" name="sq1" value="0">SCADA</label><label class="opt"><input type="radio" name="sq1" value="1">PLC / DCS</label><label class="opt"><input type="radio" name="sq1" value="2">ERP</label></div><p class="small fb" style="margin:12px 0 0" aria-live="polite" data-e="Controllers execute logic close to the equipment. SCADA supervises; it does not replace the controller."></p></fieldset><fieldset class="q" style="border:1px solid var(--line)" data-a="2"><legend class="meta">Question 3 of 3</legend><h3>When should validation start?</h3><div class="opts"><label class="opt"><input type="radio" name="sq2" value="0">After go-live</label><label class="opt"><input type="radio" name="sq2" value="1">Before installation qualification</label><label class="opt"><input type="radio" name="sq2" value="2">At the very start, with requirements</label></div><p class="small fb" style="margin:12px 0 0" aria-live="polite" data-e="Risk-based validation starts with requirements, so testing and documentation follow the design instead of chasing it."></p></fieldset></form>
+</div></section>
+<section class="band"><div class="wrap">
+ <div class="cta-band reveal">
+  <div class="cta-copy">
+   <div class="label">Get in touch</div>
+   <h2>Want to see how this applies to your plant?</h2>
+   <p>Tell us what you run today and we will show you where each system can help.</p>
+   <div class="actions"><a class="btn primary" href="contact.html">Send an enquiry &rarr;</a><a class="btn glass" href="estimator.html">Estimate your MES project</a></div>
+  </div>
+  <div class="ct-tiles">
+   <a class="ct" href="tel:+353896035006"><span class="ct-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><span><span class="ct-lab">Call us</span><b class="ct-val">+353 89 603 5006</b></span></a>
+   <a class="ct" href="mailto:sales@technimonk.ie"><span class="ct-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span><span class="ct-lab">Email us</span><b class="ct-val">sales@technimonk.ie</b></span></a>
+   <div class="ct"><span class="ct-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span><span class="ct-lab">Locations</span><b class="ct-val">Kildare, Ireland<br>Mumbai, India</b></span></div>
+  </div>
+ </div>
+</div></section>
+</main>
+<footer class="site">
+ <div class="wrap">
+  <div class="fgrid">
+   <div class="fbrand">
+    <img src="assets/logo.png" alt="TechniMonk" width="220" height="36" loading="lazy">
+    <p class="tag">Discipline built into every system.</p>
+    <p class="small">MES, industrial automation, validation and technical resourcing for regulated manufacturers.</p>
+   </div>
+   <div>
+    <h4>Services</h4>
+    <ul><li><a href="services.html#mes">MES</a></li><li><a href="services.html#automation">Industrial automation</a></li><li><a href="services.html#validation">Validation &amp; compliance</a></li><li><a href="services.html#resourcing">Resourcing</a></li><li><a href="expertise.html">Platforms &amp; standards</a></li></ul>
+   </div>
+   <div>
+    <h4>Company</h4>
+    <ul><li><a href="about.html">About</a></li><li><a href="digital-transformation.html">Digital transformation</a></li><li><a href="systems-overview.html">Systems overview</a></li><li><a href="readiness-check.html">Readiness check</a></li><li><a href="estimator.html">MES estimator</a></li><li><a href="faq.html">FAQ</a></li><li><a href="careers.html">Careers</a></li><li><a href="privacy.html">Privacy notice</a></li></ul>
+   </div>
+   <div>
+    <h4>Contact</h4>
+    <ul>
+     <li><a href="tel:+353896035006">+353 89 603 5006</a></li>
+     <li><a href="mailto:sales@technimonk.ie">sales@technimonk.ie</a></li>
+     <li>Kildare, Ireland</li>
+     <li>Mumbai, India</li>
+    </ul>
+   </div>
+  </div>
+  <div class="fbottom">
+   <span>&copy; <span data-year>2026</span> TechniMonk Limited. Registered in Ireland.</span>
+   <span>Kildare, Ireland &nbsp;·&nbsp; Mumbai, India</span>
+  </div>
+ </div>
+</footer>
+<script src="assets/site.js"></script>
+<script>
+{
+ const L = {"erp": {"id": "erp", "lv": "L4", "name": "ERP", "short": "Business planning", "what": "Enterprise Resource Planning software plans the business: orders, stock, purchasing and finance.", "does": ["Creates process orders and schedules", "Manages materials, stock and costs", "Receives confirmations and consumption from MES"], "who": "Planners, supply chain and finance teams", "help": "We design the ERP-to-MES interface so orders flow down and results flow back without re-typing."}, "mes": {"id": "mes", "lv": "L3", "name": "MES", "short": "Runs and records production", "what": "A Manufacturing Execution System guides and records the work on the shop floor in real time, and produces the electronic batch record.", "does": ["Executes master batch records step by step", "Enforces material, equipment and operator checks", "Captures data and signatures for the EBR", "Shows live progress to every team"], "who": "Operators, supervisors, QA reviewers, MES engineers", "help": "We implement and support MES on the platform that suits your site, from MBR design to go-live and hypercare."}, "scada": {"id": "scada", "lv": "L2", "name": "SCADA / HMI", "short": "Supervises the plant", "what": "Supervisory Control and Data Acquisition gives operators screens to monitor and control equipment and processes.", "does": ["Shows live process values and alarms", "Lets operators start, stop and adjust equipment", "Logs process data to historians"], "who": "Operators and automation engineers", "help": "We build clear, consistent HMI screens and connect SCADA to MES and historians."}, "plc": {"id": "plc", "lv": "L1", "name": "PLC / DCS", "short": "Controls machines and processes", "what": "Programmable Logic Controllers and Distributed Control Systems run the control logic that drives equipment, safely and repeatably.", "does": ["Executes control and interlock logic", "Runs phases and recipes for batch processes", "Reads sensors and drives actuators"], "who": "Automation and controls engineers", "help": "We design, program and commission control systems, structured to ISA-88 for batch processes."}, "equip": {"id": "equip", "lv": "L0", "name": "Equipment", "short": "The machines that make the product", "what": "Vessels, skids, packaging lines, sensors and instruments: the physical process.", "does": ["Performs the physical process", "Provides measurements to the control layer"], "who": "Engineering, maintenance and operations", "help": "We integrate new equipment and support installation, commissioning and qualification."}, "val": {"id": "val", "lv": "All", "name": "Validation & compliance", "short": "Wraps around every layer", "what": "Validation proves, with documented evidence, that each computerised system does what it should, and keeps it that way as it changes.", "does": ["Risk-based planning to GAMP 5", "Requirements, testing and traceability", "Part 11 / Annex 11 and data integrity controls", "Change control and periodic review"], "who": "Validation engineers, QA and system owners", "help": "We plan validation alongside the engineering, so systems are audit-ready at go-live, not months later."}};
+ const panel = document.getElementById('layer-panel');
+ const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const show = id => {
+  const l = L[id]; if (!l) return;
+  document.querySelectorAll('.layer').forEach(b => b.setAttribute('aria-selected', String(b.dataset.id === id)));
+  panel.setAttribute('aria-labelledby', 'tab-' + id);
+  panel.innerHTML = '<div class="label">' + esc(l.lv === 'All' ? 'Across all levels' : 'ISA-95 level ' + l.lv.slice(1)) + '</div><h3>' + esc(l.name) + '</h3><p>' + esc(l.what) + '</p><h4>What it does</h4><ul class="ticks">' + l.does.map(d => '<li>' + esc(d) + '</li>').join('') + '</ul><h4>Who works with it</h4><p>' + esc(l.who) + '</p><h4>How TechniMonk helps</h4><p style="margin:0">' + esc(l.help) + '</p>';
+ };
+ document.querySelectorAll('.layer').forEach(b => {
+  b.addEventListener('click', () => show(b.dataset.id));
+  b.addEventListener('keydown', e => {
+   if (!['ArrowDown','ArrowUp'].includes(e.key)) return;
+   e.preventDefault();
+   const all = [...document.querySelectorAll('.layer')]; const i = all.indexOf(b);
+   const nx = all[(i + (e.key === 'ArrowDown' ? 1 : all.length - 1)) % all.length]; nx.focus(); show(nx.dataset.id);
+  });
+ });
+ show('mes');
+ document.querySelectorAll('fieldset.q').forEach(f => {
+  f.addEventListener('change', e => {
+   const a = Number(f.dataset.a), v = Number(e.target.value), fb = f.querySelector('.fb');
+   f.querySelectorAll('.opt').forEach((o, i) => { o.classList.remove('right', 'wrong'); if (i === a) o.classList.add('right'); else if (i === v) o.classList.add('wrong'); });
+   fb.textContent = (v === a ? 'Correct. ' : 'Not quite. ') + fb.dataset.e;
+  });
+ });
+}
+</script>
+</body>
+</html>
