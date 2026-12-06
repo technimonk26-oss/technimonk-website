@@ -1,0 +1,7 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=$HOME/public_html/
+    - /bin/cp *.html robots.txt sitemap.xml php.ini $DEPLOYPATH
+    - /bin/mkdir -p ${DEPLOYPATH}assets
+    - /bin/cp *.css *.js *.png ${DEPLOYPATH}assets/
